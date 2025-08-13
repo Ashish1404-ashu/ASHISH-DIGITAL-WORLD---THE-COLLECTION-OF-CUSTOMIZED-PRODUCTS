@@ -1,0 +1,17 @@
+.hero {
+  background: linear-gradient(to right, #4e54c8, #8f94fb);
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: #343a40;
+  color: white;
+  padding: 20px 0;
+}
